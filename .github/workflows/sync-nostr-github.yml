@@ -37,6 +37,7 @@ env:
 
 jobs:
   sync:
+    if: vars.NOSTR_REPO != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
